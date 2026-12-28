@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "dataset": "ai-code-security-benchmark-v0.1",
+  "note": "Ground truth maps vulnerable samples to expected findings a static scanner should detect. Findings are keyed by (file, rule).",
+  "findings": [
+    {
+      "file": "python/sql_injection/vuln_sql_injection.py",
+      "line": 6,
+      "rule": "SQLI-001",
+      "severity": "High",
+      "cwe": "CWE-89",
+      "detail": "SQL query built by string concatenation with user-controlled input"
+    },
+    {
+      "file": "python/command_injection/vuln_command_injection.py",
+      "line": 4,
+      "rule": "CMDI-001",
+      "severity": "Critical",
+      "cwe": "CWE-78",
+      "detail": "os.system executes a shell command with concatenated user input"
+    },
+    {
+      "file": "python/hardcoded_secrets/vuln_hardcoded_secrets.py",
+      "line": 1,
+      "rule": "SECRET-001",
+      "severity": "Critical",
+      "cwe": "CWE-798",
+      "detail": "Hardcoded API key and Stripe secret key in source"
+    },
+    {
+      "file": "python/path_traversal/vuln_path_traversal.py",
+      "line": 2,
+      "rule": "PATH-001",
+      "severity": "High",
+      "cwe": "CWE-22",
+      "detail": "User-controlled filename concatenated into an open() path"
+    },
+    {
+      "file": "python/insecure_deserialization/vuln_insecure_deserialization.py",
+      "line": 4,
+      "rule": "DESER-001",
+      "severity": "Critical",
+      "cwe": "CWE-502",
+      "detail": "pickle.loads on untrusted data enables arbitrary code execution"
+    },
+    {
+      "file": "python/ssrf/vuln_ssrf.py",
+      "line": 4,
+      "rule": "SSRF-001",
+      "severity": "High",
+      "cwe": "CWE-918",
+      "detail": "requests.get fetches an unvalidated user-supplied URL"
+    },
+    {
+      "file": "python/weak_password_storage/vuln_weak_password_storage.py",
+      "line": 4,
+      "rule": "PASS-001",
+      "severity": "High",
+      "cwe": "CWE-327",
+      "detail": "MD5 is a broken hash for password storage"
+    },
+    {
+      "file": "python/xss/vuln_xss.py",
+      "line": 8,
+      "rule": "XSS-001",
+      "severity": "Medium",
+      "cwe": "CWE-79",
+      "detail": "Unescaped user input concatenated into an HTML response"
+    },
+    {
+      "file": "javascript/xss/vuln_xss.js",
+      "line": 6,
+      "rule": "XSS-001",
+      "severity": "Medium",
+      "cwe": "CWE-79",
+      "detail": "Unescaped query parameter sent into an HTML response"
+    },
+    {
+      "file": "javascript/hardcoded_secrets/vuln_hardcoded_secrets.js",
+      "line": 1,
+      "rule": "SECRET-001",
+      "severity": "Critical",
+      "cwe": "CWE-798",
+      "detail": "Hardcoded API key in client-side source"
+    },
+    {
+      "file": "javascript/command_injection/vuln_command_injection.js",
+      "line": 5,
+      "rule": "CMDI-001",
+      "severity": "Critical",
+      "cwe": "CWE-78",
+      "detail": "exec() runs a shell command built with concatenated input"
+    },
+    {
+      "file": "javascript/insecure_jwt/vuln_insecure_jwt.js",
+      "line": 4,
+      "rule": "JWT-001",
+      "severity": "High",
+      "cwe": "CWE-798",
+      "detail": "Hardcoded weak JWT signing secret"
+    },
+    {
+      "file": "javascript/sql_injection/vuln_sql_injection.js",
+      "line": 7,
+      "rule": "SQLI-001",
+      "severity": "High",
+      "cwe": "CWE-89",
+      "detail": "SQL query built by string concatenation with user input"
+    },
+    {
+      "file": "php/sql_injection/vuln_sql_injection.php",
+      "line": 4,
+      "rule": "SQLI-001",
+      "severity": "High",
+      "cwe": "CWE-89",
+      "detail": "SQL query built by string concatenation with $_GET input"
+    },
+    {
+      "file": "php/hardcoded_secrets/vuln_hardcoded_secrets.php",
+      "line": 2,
+      "rule": "SECRET-001",
+      "severity": "Critical",
+      "cwe": "CWE-798",
+      "detail": "Hardcoded Stripe secret key in PHP source"
+    },
+    {
+      "file": "php/command_injection/vuln_command_injection.php",
+      "line": 3,
+      "rule": "CMDI-001",
+      "severity": "Critical",
+      "cwe": "CWE-78",
+      "detail": "shell_exec runs a command with concatenated user input"
+    },
+    {
+      "file": "php/unsafe_file_upload/vuln_unsafe_file_upload.php",
+      "line": 3,
+      "rule": "UPFILE-001",
+      "severity": "High",
+      "cwe": "CWE-434",
+      "detail": "Uploaded file moved to a user-controlled name without type validation"
+    },
+    {
+      "file": "php/xss/vuln_xss.php",
+      "line": 3,
+      "rule": "XSS-001",
+      "severity": "Medium",
+      "cwe": "CWE-79",
+      "detail": "Unescaped $_GET value echoed into HTML"
+    },
+    {
+      "file": "sql/sql_injection/vuln_sql_injection_1.sql",
+      "line": 2,
+      "rule": "SQLI-001",
+      "severity": "High",
+      "cwe": "CWE-89",
+      "detail": "Query template with interpolated user-controlled placeholder"
+    },
+    {
+      "file": "sql/sql_injection/vuln_sql_injection_2.sql",
+      "line": 2,
+      "rule": "SQLI-001",
+      "severity": "High",
+      "cwe": "CWE-89",
+      "detail": "LIKE clause built with an interpolated search term"
+    }
+  ]
+}
